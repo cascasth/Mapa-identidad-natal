@@ -20,6 +20,8 @@ Cada conversación de Claude lee este archivo al empezar y lo actualiza al termi
 - En el sitio: `esencia.html` (presentación), repisa **"Vitrina Esencia"** en la Biblioteca, "🛍 Tienda Esencia" en el menú ☰ y en el pie
   de todas las páginas, y puentes "Arma tu Guardián" en el blog de astrología, `ascendente.html` y `mapa-natal.html` (solo en español).
   Todos los enlaces del sitio van a `esencia.html`; solo `esencia.html` lleva a Tiendanube.
+- [ ] **SIN PUBLICAR (decisión de Teresa, 11-dic):** todo esto está en la rama `claude/eloquent-bardeen-1bv8u9`, no en `main`.
+      Se publica cuando la tienda esté lista. Antes de unir: traer lo nuevo de `main` a la rama y revisar que no choque.
 - [ ] **Al abrir la tienda:** poner la dirección en `var TIENDA = ''` (al final de `esencia.html`) y confirmar las direcciones
       de las 4 categorías (`data-tienda="mandala-land/"`, etc.). Mientras esté vacía, los botones dicen "Abrimos muy pronto".
 - [ ] Cambiar los dibujos de la vitrina y de `esencia.html` por fotos reales cuando las haya.
@@ -112,7 +114,7 @@ Cada conversación de Claude lee este archivo al empezar y lo actualiza al termi
 ## ✅ Hecho (lo más reciente arriba)
 
 **11-dic**
-- Tienda **Esencia**: página `esencia.html`, Vitrina Esencia en la Biblioteca, botón en menú ☰ y pie de 39 páginas,
+- Tienda **Esencia** (lista en su rama, **sin publicar**): página `esencia.html`, Vitrina Esencia en la Biblioteca, botón en menú ☰ y pie de 39 páginas,
   puentes a Guardianes (blog de astrología, Ascendente, Mapa), `sitemap.xml` y `llms.txt`.
 
 **9-nov**
