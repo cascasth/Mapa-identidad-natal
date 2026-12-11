@@ -1,12 +1,29 @@
 # Pendientes — Centro Ser Integral
 
-_Última actualización: 16-oct-2026_
+_Última actualización: 11-dic-2026_
 
 Cada conversación de Claude lee este archivo al empezar y lo actualiza al terminar.
 
 ---
 
 ## 🔴 Pendiente ahora
+
+### 🛍️ Tienda Esencia (by Centro Ser Integral) — empezada el 11-dic
+- Marca: **Esencia · by Centro Ser Integral**. Colores: ciruela `#4A1236`, vino `#6D113F`, oro `#A97A2C` (solo adornos), fondo crema `#FBF6EF`.
+  Logos en `esencia/` (logo, horizontal, isotipo y el de Mandala Land).
+- 4 líneas: **Mandala Land** (arte tejido a mano, listo o por encargo) · **Guardianes** (llaveros de inicial + charms de signo,
+  colores…; la inicial va como variante y los charms como productos aparte) · **Love Luna** (gato con frases serias y graciosas:
+  descargables ya, merch próximamente) · **Intenciones**. Solo envíos a México. Sin sección "Regalos": casilla "Es para regalo".
+- La tienda vive en **Tiendanube** (Teresa la está remodelando, hoy en plan gratis). El plan gratis **no** permite dominio propio:
+  al abrir, subir al plan Básico (~$149 MXN/mes) y conectar `tienda.centroserintegral.org`.
+  Productos digitales: Tiendanube los cobra pero no manda el archivo; empezar a mano, luego app o Make.
+- En el sitio: `esencia.html` (presentación), repisa **"Vitrina Esencia"** en la Biblioteca, "🛍 Tienda Esencia" en el menú ☰ y en el pie
+  de todas las páginas, y puentes "Arma tu Guardián" en el blog de astrología, `ascendente.html` y `mapa-natal.html` (solo en español).
+  Todos los enlaces del sitio van a `esencia.html`; solo `esencia.html` lleva a Tiendanube.
+- [ ] **Al abrir la tienda:** poner la dirección en `var TIENDA = ''` (al final de `esencia.html`) y confirmar las direcciones
+      de las 4 categorías (`data-tienda="mandala-land/"`, etc.). Mientras esté vacía, los botones dicen "Abrimos muy pronto".
+- [ ] Cambiar los dibujos de la vitrina y de `esencia.html` por fotos reales cuando las haya.
+- [ ] Más adelante: puentes desde Tzolkin y Horóscopo Chino si hay charms de esos sistemas.
 
 ### 🗺️ Mapa natal
 - [ ] **Confirmar la primera venta real** con el Portero nuevo: que llegue el mapa a la persona
@@ -93,6 +110,10 @@ Cada conversación de Claude lee este archivo al empezar y lo actualiza al termi
 ---
 
 ## ✅ Hecho (lo más reciente arriba)
+
+**11-dic**
+- Tienda **Esencia**: página `esencia.html`, Vitrina Esencia en la Biblioteca, botón en menú ☰ y pie de 39 páginas,
+  puentes a Guardianes (blog de astrología, Ascendente, Mapa), `sitemap.xml` y `llms.txt`.
 
 **9-nov**
 - Íconos de Facebook, Instagram y TikTok en el pie de página de 39 páginas.

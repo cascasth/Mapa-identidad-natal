@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="/favicon.ico" type="image/x-icon">
+    <title>Esencia · Tienda de Centro Ser Integral</title>
+    <meta name="description" content="Esencia, la tienda de Centro Ser Integral: Mandala Land (arte tejido a mano), Guardianes (llaveros de tu inicial con charms de tu signo), Love Luna e Intenciones. Envíos a todo México.">
+    <meta name="author" content="Centro Ser Integral">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://centroserintegral.org/esencia.html">
+
+    <meta property="og:title" content="Esencia · by Centro Ser Integral">
+    <meta property="og:description" content="Piezas con significado: arte tejido a mano, Guardianes con tu inicial y tu signo, Love Luna e Intenciones. Envíos a todo México.">
+    <meta property="og:url" content="https://centroserintegral.org/esencia.html">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_MX">
+    <meta property="og:site_name" content="Centro Ser Integral">
+    <meta property="og:image" content="https://centroserintegral.org/esencia/esencia-logo-horizontal.png">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <style>
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+        :root {
+            --ciruela: #4A1236;
+            --vino:    #6D113F;
+            --oro:     #A97A2C;
+            --oro-claro: #E9D3A6;
+            --crema:   #FBF6EF;
+            --lila:    #F1E6EF;
+            --texto:   #2A1023;
+            --suave:   #5A3A50;
+        }
+        html { scroll-behavior: smooth; }
+        body {
+            font-family: 'Montserrat', system-ui, sans-serif;
+            background: var(--crema);
+            color: var(--texto);
+            font-size: 17px;
+            line-height: 1.65;
+        }
+        h1, h2, h3 { font-family: 'Cormorant Garamond', Georgia, serif; color: var(--ciruela); line-height: 1.15; }
+        a { color: var(--vino); }
+        img { max-width: 100%; height: auto; display: block; }
+
+        /* ─── Barra superior ─── */
+        .topbar {
+            display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+            padding: 0.8rem 1.4rem;
+            background: #fff;
+            border-bottom: 1px solid var(--oro-claro);
+            position: sticky; top: 0; z-index: 20;
+        }
+        .topbar .volver { font-size: 0.92rem; text-decoration: none; color: var(--ciruela); font-weight: 500; }
+        .topbar .volver:hover { text-decoration: underline; }
+        .btn {
+            display: inline-block;
+            background: var(--ciruela); color: #fff;
+            padding: 0.75rem 1.5rem;
+            border-radius: 40px;
+            text-decoration: none;
+            font-weight: 600; font-size: 0.95rem; letter-spacing: 0.5px;
+            transition: background 0.2s, transform 0.2s;
+            border: 2px solid var(--ciruela);
+        }
+        .btn:hover { background: var(--vino); border-color: var(--vino); transform: translateY(-2px); }
+        .btn-chico { padding: 0.45rem 1.1rem; font-size: 0.85rem; }
+        .btn-borde { background: transparent; color: var(--ciruela); }
+        .btn-borde:hover { background: var(--ciruela); color: #fff; }
+        .btn.pronto { background: #fff; color: var(--suave); border-color: var(--oro-claro); cursor: default; transform: none; }
+
+        /* ─── Portada ─── */
+        .portada {
+            text-align: center;
+            padding: 3.5rem 1.4rem 3rem;
+            background:
+                radial-gradient(ellipse 70% 60% at 50% 0%, rgba(233, 211, 166, 0.45), transparent 70%),
+                var(--crema);
+        }
+        .portada img { width: min(520px, 92%); margin: 0 auto 1.6rem; }
+        .portada .frase {
+            font-family: 'Cormorant Garamond', serif;
+            font-style: italic; font-size: 1.7rem; color: var(--ciruela);
+            max-width: 640px; margin: 0 auto 0.6rem;
+        }
+        .portada p.sub { max-width: 600px; margin: 0 auto 1.8rem; color: var(--suave); }
+        .estrella { color: var(--oro); }
+
+        /* ─── Franja de confianza ─── */
+        .confianza {
+            display: flex; flex-wrap: wrap; justify-content: center; gap: 0.6rem 2.2rem;
+            padding: 1rem 1.2rem;
+            background: var(--ciruela); color: #fff;
+            font-size: 0.95rem; font-weight: 500;
+        }
+
+        /* ─── Secciones ─── */
+        .seccion { max-width: 1080px; margin: 0 auto; padding: 3.5rem 1.4rem; }
+        .titulo { text-align: center; margin-bottom: 2.2rem; }
+        .titulo h2 { font-size: 2.4rem; font-weight: 600; }
+        .titulo p { color: var(--suave); max-width: 620px; margin: 0.4rem auto 0; }
+        .adorno { display: block; color: var(--oro); letter-spacing: 0.6rem; margin-bottom: 0.4rem; }
+
+        /* ─── Las 4 líneas ─── */
+        .lineas { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.4rem; }
+        .linea {
+            background: #fff;
+            border: 1px solid var(--oro-claro);
+            border-top: 6px solid var(--vino);
+            border-radius: 16px;
+            padding: 1.6rem 1.4rem 1.5rem;
+            display: flex; flex-direction: column;
+            box-shadow: 0 4px 18px rgba(74, 18, 54, 0.07);
+            scroll-margin-top: 90px;
+        }
+        .linea .icono { height: 120px; display: flex; align-items: center; justify-content: center; margin-bottom: 0.8rem; }
+        .linea .icono img { max-height: 120px; width: auto; }
+        .linea .icono svg { height: 110px; width: auto; }
+        .linea h3 { font-size: 1.9rem; text-align: center; }
+        .linea .lema { text-align: center; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 1.2rem; color: var(--vino); margin-bottom: 0.8rem; }
+        .linea p { font-size: 0.98rem; }
+        .linea ul { margin: 0.6rem 0 0 1.1rem; font-size: 0.95rem; }
+        .linea .acciones { margin-top: auto; padding-top: 1.2rem; text-align: center; }
+        .etiqueta { display: inline-block; background: var(--lila); color: var(--ciruela); border-radius: 20px; padding: 1px 10px; font-size: 0.8rem; font-weight: 600; }
+
+        /* ─── Arma tu Guardián ─── */
+        .guardian { background: var(--lila); }
+        .pasos { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.2rem; counter-reset: paso; }
+        .paso { background: #fff; border-radius: 14px; padding: 1.4rem; text-align: center; border: 1px solid var(--oro-claro); }
+        .paso .num {
+            width: 46px; height: 46px; margin: 0 auto 0.7rem;
+            border-radius: 50%; background: var(--vino); color: #fff;
+            display: flex; align-items: center; justify-content: center;
+            font-family: 'Cormorant Garamond', serif; font-size: 1.5rem; font-weight: 700;
+        }
+        .paso h3 { font-size: 1.45rem; margin-bottom: 0.3rem; }
+        .centro { text-align: center; margin-top: 2rem; }
+
+        /* ─── Qué es Esencia ─── */
+        .historia { display: grid; grid-template-columns: 220px 1fr; gap: 2.2rem; align-items: center; max-width: 900px; margin: 0 auto; }
+        .historia img { width: 220px; }
+        .historia h2 { font-size: 2.2rem; margin-bottom: 0.6rem; }
+        .historia p + p { margin-top: 0.8rem; }
+
+        /* ─── Puente al Mapa ─── */
+        .puente {
+            max-width: 860px; margin: 0 auto 3.5rem;
+            background: linear-gradient(135deg, #1E1035, #3b1d66);
+            color: #f3ecdf;
+            border-radius: 18px;
+            padding: 2.2rem 1.8rem;
+            text-align: center;
+        }
+        .puente h2 { color: #f0d27a; font-size: 2rem; margin-bottom: 0.5rem; }
+        .puente p { max-width: 600px; margin: 0 auto 1.4rem; }
+        .puente .btn { background: #C9A030; border-color: #C9A030; color: #1E1035; }
+        .puente .btn:hover { background: #e8c96a; border-color: #e8c96a; }
+
+        /* ─── Pie ─── */
+        footer {
+            text-align: center;
+            padding: 2.4rem 1.4rem 2.8rem;
+            background: #fff;
+            border-top: 1px solid var(--oro-claro);
+            color: var(--suave);
+            font-size: 0.95rem;
+        }
+        footer img { width: 210px; margin: 0 auto 1rem; }
+        .footer-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem 1.6rem; margin-bottom: 0.8rem; }
+        .footer-links a { color: var(--ciruela); text-decoration: none; }
+        .footer-links a:hover { text-decoration: underline; }
+        .csi-redes{display:flex;justify-content:center;gap:1.1rem;margin:1rem 0 .6rem}
+        .csi-redes a{display:inline-flex;width:40px;height:40px;align-items:center;justify-content:center;border:1px solid rgba(74,18,54,.45);border-radius:50%;color:var(--ciruela);transition:background .25s}
+        .csi-redes a:hover,.csi-redes a:focus-visible{background:rgba(74,18,54,.08)}
+        .csi-redes svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+
+        @media (max-width: 700px) {
+            .portada .frase { font-size: 1.4rem; }
+            .titulo h2 { font-size: 2rem; }
+            .historia { grid-template-columns: 1fr; text-align: center; }
+            .historia img { margin: 0 auto; width: 170px; }
+            .topbar .btn-chico { padding: 0.4rem 0.8rem; }
+        }
+        @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+    </style>
+
+<!-- Medición: no cuenta las vistas previas ni los dispositivos de Teresa.
+     Abrir cualquier página con ?soy-teresa apaga la medición en ese dispositivo; con ?no-soy-teresa se vuelve a encender. -->
+<script>
+(function () {
+    var q = location.search, interna = false;
+    try {
+        if (/[?&]soy-teresa\b/.test(q)) { localStorage.setItem('csi_interna', '1'); alert('Listo: las visitas de este dispositivo ya no cuentan en las estadísticas.'); }
+        if (/[?&]no-soy-teresa\b/.test(q)) { localStorage.removeItem('csi_interna'); alert('Listo: este dispositivo vuelve a contar en las estadísticas.'); }
+        interna = localStorage.getItem('csi_interna') === '1';
+    } catch (e) {}
+    window.CSI_MEDIR = !interna && /(^|\.)centroserintegral\.org$/.test(location.hostname);
+    if (!window.CSI_MEDIR) {
+        // Sin medición: funciones vacías para que ninguna página falle al llamarlas
+        window.fbq = window.fbq || function () {};
+        window.clarity = window.clarity || function () {};
+    }
+})();
+</script>
+
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1389833309683131');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1389833309683131&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+
+<script type="text/javascript">
+    if (window.CSI_MEDIR) (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "xjfjiflf3z");
+</script>
+
+</head>
+<body>
+
+    <!-- ─── BARRA SUPERIOR ─── -->
+    <header class="topbar">
+        <a class="volver" href="/index.html">← Biblioteca del Ser</a>
+        <a class="btn btn-chico" data-tienda="" href="#lineas">Entrar a la tienda</a>
+    </header>
+
+    <!-- ─── PORTADA ─── -->
+    <section class="portada">
+        <img src="/esencia/esencia-logo.png" alt="Esencia by Centro Ser Integral" width="700" height="687">
+        <p class="frase">Piezas con significado, hechas para recordarte quién eres.</p>
+        <p class="sub">Arte tejido a mano, accesorios con tu inicial y tu signo, ternura con humor y palabras para crecer. Cada pedido sale envuelto con cariño, listo para regalar.</p>
+        <a class="btn" data-tienda="" href="#lineas">✦ Entrar a la tienda</a>
+    </section>
+
+    <div class="confianza">
+        <span>✦ Envíos a todo México</span>
+        <span>✦ Hecho a mano</span>
+        <span>✦ Envuelto para regalo</span>
+        <span>✦ Pago seguro</span>
+    </div>
+
+    <!-- ─── LAS 4 LÍNEAS ───
+         Cada botón lleva a su categoría en la tienda.
+         La dirección de la tienda se cambia en UN solo lugar: la variable TIENDA al final de esta página.
+         data-tienda = la parte final de la dirección de esa categoría en Tiendanube. -->
+    <section class="seccion" id="lineas">
+        <div class="titulo">
+            <span class="adorno">✦ ✦ ✦</span>
+            <h2>Las cuatro líneas de Esencia</h2>
+            <p>Elige por dónde empezar.</p>
+        </div>
+
+        <div class="lineas">
+
+            <article class="linea" id="mandala-land">
+                <div class="icono"><img src="/esencia/mandala-land-logo.png" alt="Mandala Land, tejido a mano" width="500" height="561" loading="lazy"></div>
+                <h3>Mandala Land</h3>
+                <p class="lema">Arte y armonía</p>
+                <p>Mandalas y piezas <strong>tejidas a mano</strong>, una por una, para llenar tu espacio de color y calma.</p>
+                <ul>
+                    <li><strong>Piezas listas</strong> para llevar</li>
+                    <li><strong>Por encargo:</strong> tú eliges tamaño y colores</li>
+                </ul>
+                <div class="acciones"><a class="btn" data-tienda="mandala-land/" href="#lineas">Ver Mandala Land →</a></div>
+            </article>
+
+            <article class="linea" id="guardianes">
+                <div class="icono">
+                    <svg viewBox="0 0 120 120" role="img" aria-label="Llavero con inicial y charm">
+                        <circle cx="60" cy="22" r="14" fill="none" stroke="#A97A2C" stroke-width="4"/>
+                        <line x1="60" y1="36" x2="60" y2="48" stroke="#A97A2C" stroke-width="3"/>
+                        <rect x="36" y="48" width="48" height="58" rx="10" fill="#4A1236"/>
+                        <text x="60" y="92" text-anchor="middle" font-family="Cormorant Garamond, serif" font-size="44" font-weight="700" fill="#F4E3BF">E</text>
+                        <line x1="64" y1="40" x2="92" y2="58" stroke="#A97A2C" stroke-width="2"/>
+                        <path d="M92 52 l3 7 7 3 -7 3 -3 7 -3 -7 -7 -3 7 -3z" fill="#A97A2C"/>
+                    </svg>
+                </div>
+                <h3>Guardianes</h3>
+                <p class="lema">Accesorios con significado personal</p>
+                <p><strong>Llaveros con tu inicial</strong> que puedes acompañar con charms de tu signo, tus colores y lo que te represente.</p>
+                <ul>
+                    <li>Elige tu letra de la A a la Z</li>
+                    <li>Suma uno o varios charms</li>
+                </ul>
+                <div class="acciones"><a class="btn" data-tienda="guardianes/" href="#lineas">Arma tu Guardián →</a></div>
+            </article>
+
+            <article class="linea" id="love-luna">
+                <div class="icono">
+                    <svg viewBox="0 0 120 120" role="img" aria-label="El gato Love Luna con la luna">
+                        <path d="M84 14a30 30 0 1 0 22 46 24 24 0 1 1-22-46z" fill="#E9C9DC"/>
+                        <path d="M40 108c-12 0-18-10-14-24 3-10 8-16 8-26l-5-16 11 9h20l11-9-5 16c0 10 5 16 8 26 4 14-2 24-14 24z" fill="#2A1023"/>
+                        <path d="M86 102c14 0 18-12 10-20" fill="none" stroke="#2A1023" stroke-width="6" stroke-linecap="round"/>
+                        <path d="M44 62q4 3 8 0M58 62q4 3 8 0" fill="none" stroke="#F4E3BF" stroke-width="2" stroke-linecap="round"/>
+                        <path d="M55 70l2 2 2-2" fill="none" stroke="#F4E3BF" stroke-width="1.6" stroke-linecap="round"/>
+                        <path d="M55 88c-4-4-8-1-6 3l6 5 6-5c2-4-2-7-6-3z" fill="#C2185B"/>
+                    </svg>
+                </div>
+                <h3>Love Luna</h3>
+                <p class="lema">Consciencia con humor y ternura</p>
+                <p>El gato Love Luna y sus frases espirituales: unas muy serias y otras para reírte de ti con cariño.</p>
+                <ul>
+                    <li><span class="etiqueta">Descargables</span>: stickers digitales, fondos de pantalla y separadores para imprimir</li>
+                    <li><span class="etiqueta">Próximamente</span> Tazas, libretas, stickers, playeras, separadores y totes</li>
+                </ul>
+                <div class="acciones"><a class="btn" data-tienda="love-luna/" href="#lineas">Ver Love Luna →</a></div>
+            </article>
+
+            <article class="linea" id="intenciones">
+                <div class="icono">
+                    <svg viewBox="0 0 120 120" role="img" aria-label="Tarjeta de intención">
+                        <rect x="30" y="18" width="62" height="86" rx="6" fill="#fff" stroke="#A97A2C" stroke-width="3" transform="rotate(8 61 61)"/>
+                        <rect x="26" y="16" width="62" height="86" rx="6" fill="#FBF6EF" stroke="#4A1236" stroke-width="3"/>
+                        <path d="M57 30 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3z" fill="#A97A2C"/>
+                        <line x1="38" y1="64" x2="76" y2="64" stroke="#6D113F" stroke-width="3" stroke-linecap="round"/>
+                        <line x1="42" y1="74" x2="72" y2="74" stroke="#6D113F" stroke-width="3" stroke-linecap="round"/>
+                        <line x1="46" y1="84" x2="68" y2="84" stroke="#6D113F" stroke-width="3" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                <h3>Intenciones</h3>
+                <p class="lema">Palabras y recursos para crecer</p>
+                <p>Tarjetas, frases y recursos para acompañar tus procesos de autoconocimiento, todos los días.</p>
+                <div class="acciones"><a class="btn" data-tienda="intenciones/" href="#lineas">Ver Intenciones →</a></div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- ─── ARMA TU GUARDIÁN ─── -->
+    <section class="guardian">
+        <div class="seccion">
+            <div class="titulo">
+                <span class="adorno">✦ ✦ ✦</span>
+                <h2>Arma tu Guardián</h2>
+                <p>Un llavero que lleva tu letra y lo que te representa. Para ti o para regalar.</p>
+            </div>
+            <div class="pasos">
+                <div class="paso"><div class="num">1</div><h3>Elige tu inicial</h3><p>De la A a la Z: la tuya o la de alguien que quieres.</p></div>
+                <div class="paso"><div class="num">2</div><h3>Suma tus charms</h3><p>El de tu signo, tus colores… lleva uno o varios.</p></div>
+                <div class="paso"><div class="num">3</div><h3>Te lo enviamos</h3><p>Envuelto con cariño, a cualquier parte de México.</p></div>
+            </div>
+            <p class="centro">¿No sabes cuál es tu signo o tu ascendente? <a href="/ascendente.html">Descúbrelo gratis aquí</a>.</p>
+            <div class="centro"><a class="btn" data-tienda="guardianes/" href="#lineas">✦ Arma tu Guardián</a></div>
+        </div>
+    </section>
+
+    <!-- ─── QUÉ ES ESENCIA ─── -->
+    <section class="seccion">
+        <div class="historia">
+            <img src="/esencia/esencia-isotipo.png" alt="" width="420" height="359" loading="lazy">
+            <div>
+                <h2>¿Qué es Esencia?</h2>
+                <p>Esencia es la tienda de <strong>Centro Ser Integral</strong>. Aquí, lo que exploramos en la Biblioteca del Ser se vuelve algo que puedes tocar, usar y regalar.</p>
+                <p>Cada pieza nace con una intención: recordarte quién eres, acompañar tu camino o sacarte una sonrisa en medio del proceso.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ─── PUENTE AL MAPA ─── -->
+    <section class="puente">
+        <h2>¿Quieres conocerte a fondo?</h2>
+        <p>El <strong>Mapa de Identidad Natal</strong> es una lectura escrita y personalizada que cruza 7 sistemas simbólicos para mostrarte tu arquetipo central, tu misión de vida y tu sello. Te llega por correo en PDF.</p>
+        <a class="btn" href="/mapa-natal.html">Conocer el Mapa de Identidad Natal</a>
+    </section>
+
+    <!-- ─── PIE ─── -->
+    <footer>
+        <img src="/esencia/esencia-logo-horizontal.png" alt="Esencia by Centro Ser Integral" width="1000" height="286" loading="lazy">
+        <div class="footer-links">
+            <a href="/index.html">Biblioteca del Ser</a>
+            <a href="/mapa-natal.html">Mapa de Identidad Natal</a>
+            <a href="/blog/">Blog</a>
+            <a href="/privacidad.html">Política de Privacidad</a>
+            <a href="mailto:centro.ser.integral@gmail.com">centro.ser.integral@gmail.com</a>
+        </div>
+        <div class="csi-redes" aria-label="Redes sociales de Centro Ser Integral">
+          <a href="https://www.facebook.com/CentroSerIntegral" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 3h-2.5A3.5 3.5 0 0 0 9 6.5V21"/><path d="M6 11h8"/></svg></a>
+          <a href="https://www.instagram.com/centroserintegral/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg></a>
+          <a href="https://www.tiktok.com/@centroserintegral" target="_blank" rel="noopener" aria-label="TikTok" title="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M13.5 3c.4 2.6 2.3 4.5 5 4.8"/></svg></a>
+        </div>
+        <p>© 2026 Centro Ser Integral · Envíos solo dentro de México</p>
+    </footer>
+
+    <script>
+    // ─── DIRECCIÓN DE LA TIENDA ────────────────────────────────
+    // Cuando la tienda abra, pon aquí su dirección, por ejemplo:
+    //   var TIENDA = 'https://tienda.centroserintegral.org/';
+    // Mientras esté vacía, los botones dicen "Abrimos muy pronto" y no llevan a ningún lado.
+    var TIENDA = '';
+
+    (function () {
+        document.querySelectorAll('[data-tienda]').forEach(function (b) {
+            if (TIENDA) {
+                b.href = TIENDA.replace(/\/?$/, '/') + b.getAttribute('data-tienda');
+                b.target = '_blank';
+                b.rel = 'noopener';
+                b.addEventListener('click', function () {
+                    if (window.fbq) fbq('trackCustom', 'IrATienda', { linea: b.getAttribute('data-tienda') || 'inicio' });
+                    if (window.clarity) clarity('event', 'ir_a_tienda');
+                });
+            } else if (b.closest('.linea, .guardian, .portada')) {
+                b.textContent = '✦ Abrimos muy pronto';
+                b.classList.add('pronto');
+                b.removeAttribute('href');
+                b.setAttribute('aria-disabled', 'true');
+            } else {
+                b.textContent = 'Ver las líneas';
+            }
+        });
+    })();
+    </script>
+</body>
+</html>
