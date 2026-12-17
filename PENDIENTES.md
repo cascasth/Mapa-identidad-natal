@@ -1,6 +1,6 @@
 # Pendientes — Centro Ser Integral
 
-_Última actualización: 16-oct-2026_
+_Última actualización: 17-dic-2026_
 
 Cada conversación de Claude lee este archivo al empezar y lo actualiza al terminar.
 
@@ -94,6 +94,9 @@ Cada conversación de Claude lee este archivo al empezar y lo actualiza al termi
 
 ## ✅ Hecho (lo más reciente arriba)
 
+**17-dic**
+- CLAUDE.md al día con el flujo real de Make: Portero → generador en línea recta, 2 PDF (Mapa y Libro) en un solo correo.
+
 **9-nov**
 - Íconos de Facebook, Instagram y TikTok en el pie de página de 39 páginas.
 - Clarity en las 24 páginas del blog.
@@ -149,7 +152,7 @@ Cada conversación de Claude lee este archivo al empezar y lo actualiza al termi
 | Escenario | Para qué |
 |---|---|
 | Mapa Natal · Portero (verifica pago PayPal) | Recibe el pedido de la página del Mapa, verifica el pago y lo pasa al generador |
-| Integration Webhooks Mapa Natal | Genera el mapa (Claude, imagen, PDF) y lo manda por correo |
+| Integration Webhooks Mapa Natal | Genera el mapa (Claude, sello con OpenAI, 2 PDF con PDF.co) y lo manda en un solo correo |
 | Árbol Pro · Portero (verifica pago y da acceso) | Verifica el pago del Árbol Pro y manda la llave |
 | CSI · Acceso · Enviar link | Manda por correo el enlace de acceso a calculadoras |
 | CSI · Acceso · Validar link | Revisa que la llave del enlace sea válida |
