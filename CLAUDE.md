@@ -48,18 +48,31 @@ La IA **no calcula, solo interpreta**. Si un dato parece raro, se revisa el cód
 - Para el Tzolkin, la fuente oficial es `tzolkin.html` de este sitio, no tablas externas.
 - Ascendente: freeastrologyapi, con coordenadas de la API de Google Maps.
 
-## Flujo en Make.com — escenario "Integration Webhooks" (ID 5119514)
-1  Webhook: recibe los datos del formulario de `mapa-natal.html`.
-2  HTTP: freeastrologyapi calcula el ascendente.
+## Flujo en Make.com (zona us2) — revisado en Make el 17-dic-2026
+La página del Mapa **no** llama directo al generador: primero pasa por el **Portero**.
+
+**Mapa Natal · Portero (ID 6623133)**: recibe el pedido de `mapa-natal.html` con el número de orden →
+consulta la orden en PayPal → revisa en el data store "CSI · Pagos verificados" que no se haya usado →
+si está pagada: la anota como usada y pasa el pedido al generador; si no (y trae correo): avisa a Teresa por Gmail.
+Las llaves de PayPal viven solo en su módulo "🔑 … (PEGA AQUÍ)".
+
+**Integration Webhooks Mapa Natal (ID 5119514)** — el generador, en línea recta (sin router):
+1  Webhook: recibe los datos (nombre, fecha, hora, ciudad, correo, idioma).
+2  HTTP: freeastrologyapi calcula el ascendente (filtro: solo sigue si trae nombre).
 11 JavaScript: todos los cálculos.
 3  Set Variables.
-7  IA intérprete: genera **solo JSON**, nada de HTML.
-13 IA correctora.
+7  IA intérprete (Claude): genera **solo JSON**, nada de HTML.
+13 IA correctora (Claude).
 17 JavaScript: lee y valida el JSON; si falta un campo, detiene el escenario con error en vez de mandar un PDF incompleto.
-18 Router:
-   → 6  Gmail: mapa completo (todo el HTML vive aquí).
-   → 20 JavaScript: prompt del sello → 21 generación de imagen del sello → 22 Gmail: envía el sello.
-Hay versión en español y en inglés.
+20 JavaScript: prompt del sello.
+21 OpenAI (gpt-image-1): imagen del sello.
+24 PDF.co: PDF "Mapa de Identidad Natal – [nombre]" (4 páginas).
+25 PDF.co: PDF "Libro de Lectura Natal – [nombre]" (15 páginas).
+6  Gmail: **un solo correo** con el mapa en HTML + 3 adjuntos (sello, Mapa PDF, Libro PDF).
+Español e inglés van en el mismo escenario: todo cambia según el campo `idioma` (`en` = inglés).
+
+Otros escenarios activos: **Árbol Pro · Portero** (6623768), **CSI · Acceso · Enviar link** (6572020) y
+**CSI · Acceso · Validar link** (6572013). Ver la tabla de `PENDIENTES.md`.
 
 Detalles de Make:
 - `parseJSON()` no existe en Tools ni Set Variables: el JSON se lee con un módulo de JavaScript.
