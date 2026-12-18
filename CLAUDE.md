@@ -102,3 +102,17 @@ Detalles de Make:
   (Vercel los publica solos al unir a `main`).
 - `privacidad.html` — aviso de privacidad.
 - `sitemap.xml`, `robots.txt`, `llms.txt` — mantenerlos al día cuando se agregue o quite una página.
+
+## Esencia (la tienda)
+- Esencia by Centro Ser Integral: tienda de objetos con significado en Tiendanube
+  (cactystore.mitiendanube.com). Es extensión comercial de CSI, pero con identidad visual propia.
+- La integración en el sitio (esencia.html + enlaces) está en la rama
+  claude/eloquent-bardeen-1bv8u9, SIN publicar hasta que la tienda abra.
+  Antes de unirla, ponla al día con main. No la unas sin permiso de Teresa.
+- Se lanza con las colecciones Mandala Land y Guardianes.
+- No confundir con Cacty Bakes (repostería de Teresa, otro negocio).
+
+## Cerebro de Teresa
+- Si trabajas en su computadora con acceso a la carpeta "Cerebro Tere IA", lee su AGENTS.md
+  y areas/centro-ser-integral/ antes de empezar. Si no tienes acceso (Claude Code en la nube),
+  tu contexto es este archivo y PENDIENTES.md.
